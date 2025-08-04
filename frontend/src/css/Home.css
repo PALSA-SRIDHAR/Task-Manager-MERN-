@@ -1,0 +1,51 @@
+.task-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 20px;
+  padding: 20px;
+}
+
+.task-item {
+  width: 280px;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+  background-color: #f9f9f9; /* default fallback */
+}
+
+.task-item:nth-child(1n) {
+  background-color: #e0f7fa; /* Light Cyan */
+}
+.task-item:nth-child(2n) {
+  background-color: #f1f8e9; /* Light Green */
+}
+.task-item:nth-child(3n) {
+  background-color: #fff3e0; /* Light Orange */
+}
+.task-item:nth-child(4n) {
+  background-color: #ede7f6; /* Light Purple */
+}
+.task-item:nth-child(5n) {
+  background-color: #fce4ec; /* Light Pink */
+}
+
+.task-item:hover {
+  transform: translateY(-5px);
+}
+
+.task-item h3 {
+  margin: 0 0 10px;
+  color: #333;
+}
+
+.task-item p {
+  margin: 5px 0;
+  color: #444;
+}
+
+.task-item strong {
+  color: #111;
+}

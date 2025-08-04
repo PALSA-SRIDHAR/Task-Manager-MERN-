@@ -1,0 +1,36 @@
+/* Navbar.css */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #007bff;
+  padding: 12px 24px;
+  color: white;
+}
+
+.navbar h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px; /* Proper space between links */
+}
+
+.navbar-links a,
+.navbar-links span {
+  color: white;
+  text-decoration: none; /* Removes underline */
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+.navbar-links a:hover,
+.navbar-links span:hover {
+  background-color: #0056b3;
+}
